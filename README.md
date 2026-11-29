@@ -1,4 +1,4 @@
-# Capylumei
+# 噜噜妹相册
 
 Source of [capylumei.com](https://capylumei.com/), a small photo album served by GitHub Pages.
 
